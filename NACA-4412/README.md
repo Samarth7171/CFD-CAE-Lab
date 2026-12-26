@@ -21,7 +21,7 @@ Investigate lift characteristics and pressure distribution at different angles o
 
 ## Report
 
-Original PDF upload pending.
+[View the original CFD report (PDF)](NACA-4412-Original-Report.pdf)
 
 ## Reference
 
